@@ -41,4 +41,5 @@
 - inputDialog.dart
   - a small window with a single growth setting's name and dialog box for the user to input a new setting
 - **growGuide.dart**
-  - **will be a (potential pop-up) guide with a bunch of tips and common problems
+  - **will contain textWidget**
+  - **will be a (potential pop-up) guide with a bunch of tips and common problems**
