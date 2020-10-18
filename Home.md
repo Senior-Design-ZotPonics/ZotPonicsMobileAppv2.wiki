@@ -1,3 +1,4 @@
 # Pages
-- File hierarchy
+- Files
 - Using the app
+- Flutter notes
