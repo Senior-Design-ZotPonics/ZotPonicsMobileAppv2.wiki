@@ -1,3 +1,5 @@
+![](https://github.com/Senior-Design-ZotPonics/Documentation/blob/master/App%20Hierarchy.png)
+
 - main.dart
 - homePage.dart
 - textWidget.dart
