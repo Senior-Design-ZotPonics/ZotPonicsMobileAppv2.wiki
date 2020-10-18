@@ -4,7 +4,11 @@
   - contains homePage
 - homePage.dart
   - contains settingsPage, infoCard, demoPage, services (imported but not used), textWidget
+    - **will remove demoPage and services connection**
   - **currently the individual system's growth factors, but will be changed to a menu of multiple systems**
+- **systemPage.dart**
+  - **will contain settingsPage, infoCard, demoPage, services, textWidget**
+  - **will be a copied version of the current homePage to reflect a single system's growth factors**
 - settingsPage.dart
   - contains demoPage, services, settingItem, saveProfileButton (imported but not used), timeSettingItem, textWidget, profilePage, inputDialog
   - an individual system's growth settings
@@ -18,7 +22,7 @@
   - API connection using http get
 - settingItem.dart
   - contains textWidget, InputDialog
-  - a single growth setting (aspiring) formatted with an icon, name, and setting info
+  - a single growth setting (to send to database) formatted with an icon, name, and setting info
 - saveProfileButton.dart
   - contains textWidget, InputDialog
   - a save button that displays a temporary message indicating save status when pressed
