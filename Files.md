@@ -40,4 +40,5 @@
   - **need to fix display to immediately reflect loaded profile**
 - inputDialog.dart
   - a small window with a single growth setting's name and dialog box for the user to input a new setting
-
+- **growGuide.dart**
+  - **will be a (potential pop-up) guide with a bunch of tips and common problems
