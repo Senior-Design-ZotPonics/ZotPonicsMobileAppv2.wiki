@@ -1,15 +1,39 @@
-![](https://github.com/Senior-Design-ZotPonics/Documentation/blob/master/App%20Hierarchy.png)
+![mobile app 2.0 hierarchy](https://github.com/Senior-Design-ZotPonics/Documentation/blob/master/mobile%20app%202.0%20hierarchy.jpg)
 
-- main.dart
+- main.dart:
+  - contains homePage
 - homePage.dart
-- textWidget.dart
-- infoCard.dart
-- demoCard.dart
-- demoPage.dart
-- services.dart
-- profilePage.dart
-- inputDialog.dart
-- settingItem.dart
-- timeSettingItem.dart
-- saveProfileButton.dart
+  - contains settingsPage, infoCard, demoPage, services (imported but not used), textWidget
+  - **currently the individual system's growth factors, but will be changed to a menu of multiple systems**
 - settingsPage.dart
+  - contains demoPage, services, settingItem, saveProfileButton (imported but not used), timeSettingItem, textWidget, profilePage, inputDialog
+  - an individual system's growth settings
+- infoCard.dart
+  - contains textWidget
+  - a single growth setting (current) formatted with an icon and inkwell touch effect
+- demoPage.dart
+  - contains services, textWidget, demoCard
+  - an individual system's set of immediate hardware control settings
+- services.dart
+  - API connection using http get
+- settingItem.dart
+  - contains textWidget, InputDialog
+  - a single growth setting (aspiring) formatted with an icon, name, and setting info
+- saveProfileButton.dart
+  - contains textWidget, InputDialog
+  - a save button that displays a temporary message indicating save status when pressed
+  - **need to add the option to save the settings as a new profile**
+- timeSettingItem.dart
+  - contains textWidget
+  - an interactive clock for a time setting with all hours and 5 minute intervals
+  - **code currently only reads the hour despite having a minute setting, so the time setting needs to reflect the minutes too**
+- textWidget.dart
+  - simple text formatting for font, color, weight, size
+- demoCard.dart
+  - a single hardware control setting with an icon, name, and switch
+- profilePage.dart
+  - list of preset profiles for user to load
+  - **need to fix display to immediately reflect loaded profile**
+- inputDialog.dart
+  - a small window with a single growth setting's name and dialog box for the user to input a new setting
+
