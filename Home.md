@@ -3,3 +3,4 @@
 - Growing guide with tips and common problems
 - Icon change
 - Updated menu of multiple systems, each with their independent settings like with the original app
+- Shelf value will be added to json data
