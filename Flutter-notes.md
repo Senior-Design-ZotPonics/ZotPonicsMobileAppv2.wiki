@@ -1,5 +1,7 @@
 ## Setup
-- Need Android Studio and Flutter installed
+- Download Android Studio and Flutter sdk
+- Put Flutter in environment variables
+- In Android Studio, set up Dart sdk in File -> Settings -> Languages & Frameworks -> Dart -> Dart SDK path: FLUTTER_DIRECTORY\bin\cache\dart-sdk
 - Set up emulator in Android Studio
 
 ## Running the emulator
