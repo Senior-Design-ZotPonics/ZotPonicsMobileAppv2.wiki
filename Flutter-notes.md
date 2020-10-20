@@ -2,7 +2,10 @@
 - Download Android Studio and Flutter sdk
 - Put Flutter in environment variables
 - In Android Studio, File -> Settings -> Languages & Frameworks -> Dart -> Dart SDK path: FLUTTER_DIRECTORY\bin\cache\dart-sdk
-- In Android Studio, AVD Manager -> download Android Emulator Hypervisor Driver for AMD Processors
+- In Android Studio, File -> Settings -> Appearance & Behavior -> System Settings -> Android SDK
+  - Android SDK is saved in U:\Users\USER\AppData\Local\Android
+  - In SDK Tools, download Android Emulator Hypervisor Driver for AMD Processors
+  - Ran into issue with failed download, try solution in https://github.com/google/android-emulator-hypervisor-driver-for-amd-processors/issues/31
 - Set up emulator in Android Studio
 
 ## Running the emulator
