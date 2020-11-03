@@ -16,3 +16,6 @@ The kinds of icon files needed are various sizes of:
 I used the free program InkScape to create the base .svg file and it allows you to export the .png images in all the sizes needed without losing quality. 
 
 Icon files are saved in `android\app\src\main\res\...` and `ios\Runner\Assets.xcassets\AppIcon.appiconset` - I checked Sid's app icon change commit to identify these files. Then to change the background color for the clear background icons, I changed the hex value in `android\app\src\main\res\values\colors.xml` and `pubspec.yaml`.
+
+### Added multi-system functionality
+I changed the existing homePage to a menu of the shelves, and copied over the old homePage into systemPage. Since I wanted to reformat the InfoCard for the homePage menu, I made shelfButton to have bigger text/icons as well as redirect the homePage to a shelf's systemPage. The systemPage, settingsPage, demoPage, and services were all updated to include shelfNumber. 
