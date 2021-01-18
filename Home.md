@@ -2,8 +2,8 @@
 - **Icon change**
 - Preset plant profiles (already added, but eventually there will be accurate plants and settings in a more appealing format)
 - Growing guide with tips and common problems
-- Updated menu of multiple systems, each with their independent settings like with the original app
-- Shelf value will be added to json data
+- **Updated menu of multiple systems, each with their independent settings like with the original app**
+- **Shelf value will be added to json data**
 
 ## Log
 ### Changed app icon
@@ -19,3 +19,13 @@ Icon files are saved in `android\app\src\main\res\...` and `ios\Runner\Assets.xc
 
 ### Added multi-system functionality
 I changed the existing homePage to a menu of the shelves, and copied over the old homePage into systemPage. Since I wanted to reformat the InfoCard for the homePage menu, I made shelfButton to have bigger text/icons as well as redirect the homePage to a shelf's systemPage. The systemPage, settingsPage, demoPage, and services were all updated to include shelfNumber. 
+
+### Multi-system functionality for local server
+With the shift from pythonanywhere to a local Pi server, the server URL is an easy change to the Pi's address in services.dart.
+
+### Basic grow guide menus
+The homePage now has a guide button in the upper right corner that leads to the growGuide menu of various guide topics. For now, the topics are: an overview of hydroponics, getting started with ZotPonics, recommended plants for hydroponic gardening, and how to maintain the system. I figure that these topic sub-menus will vary in structure based on their content, so I'm just giving them all their own modules. The sub-menus will eventually need to be filled with actual information, but I just have placeholders for now.
+
+### Create/delete profiles
+The profile features we need to implement are to create, delete, load, and possibly edit. Since there was already a way to edit settings and save them on the settingsPage, I didn't want to add another edit option. The create button will save the current settings under the user-specified name, which has to be a new name not already in the existing profiles. The new profile name either needs to allow numbers in the name or should be prevented from having numbers, which I'll decide later. The delete button will show a drop-down menu of the user's created profiles, which they can select and it'll be removed from the list. And each profile now comes with a load button to load the associated settings, but I'll work on the actual load configuration in the future.
+I thought about it for a while, and I hope that this is a clear design. Users will edit and save settings on the settingsPage, which can avoid the use of profiles for those who don't want them. And for those who do want them, there are default profiles available as well as the options to create new profiles and delete them. My only worry is that the profile creation process might be confusing - users will have to edit settings and save them on one page, and then save again with the create button. If I don't think of a cleaner process, I'll just make sure to state it clearly on the growing guide.
