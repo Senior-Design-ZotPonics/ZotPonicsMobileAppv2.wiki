@@ -33,3 +33,12 @@ I thought about it for a while, and I hope that this is a clear design. Users wi
 
 ### Create/delete profiles w/ full functionality
 There were a few verification features that I didn't fully implement with the last commit and now they're fixed. The delete drop-down menu had an error where it would look for the recently deleted profile when deleting again, and that was fixed by resetting the deleteName variable. The load button also works now that I copied over the postSettings() function. And when a profile is loaded, there is now a confirmation pop-up and a proper refresh of settingsPage. I wanted to add an error pop-up for invalid profile names, but I couldn't currently find a way to use the snackBar on an AlertDialog.
+
+### Moved demoPage and rearranged settingsPage
+The demoPage wasn't that important, and I thought it was cluttering up the menus by having one for each shelf. So now it can be accessed from the homePage and will switch the same kinds of actuators on every shelf on/off all at once. Now the settingsPage only has the profilePage submenu, and I moved it to a bottom bar menu. That way, the actions that can be done on the settingsPage are all in one place.
+
+### Updated hydroponicsOverview
+I added some public domain hydroponics pictures to make the guide look nicer. That required updating pubspec.yaml with the file paths.
+
+### Updated hydroponicGardening
+Just basic plant information for the recommended plants.
