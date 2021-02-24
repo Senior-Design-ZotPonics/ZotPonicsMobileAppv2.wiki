@@ -42,3 +42,6 @@ I added some public domain hydroponics pictures to make the guide look nicer. Th
 
 ### Updated hydroponicGardening
 Just basic plant information for the recommended plants.
+
+### Removed nutrientRatio factor and updated profile settings
+After checking with the backend team, we confirmed that nutrientRatio has no sensors and decided to take it out of the settings. I also changed and filled out the plant profiles based on the recommendations in the guide.
