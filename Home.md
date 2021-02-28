@@ -48,3 +48,6 @@ After checking with the backend team, we confirmed that nutrientRatio has no sen
 
 ### Commented out demo features
 Backend doesn't currently include demo features, so I took it out to avoid error messages.
+
+### Moved notifications and baseLevel to homePage
+The notifications used to be on systemPage, but it's messier to have that code there. Also, baseLevel is repetitive when it's the same for the whole system, so I moved that to homePage too. The look of the homePage wasn't quite the same, and I stretched the size of shelfButton to compensate. Currently though, still not 100% confident that the notifications are working. I tested it at a specific time and it worked, but I can't say whether the biweekly settings are fully working yet.
