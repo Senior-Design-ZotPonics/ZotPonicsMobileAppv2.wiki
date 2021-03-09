@@ -19,3 +19,4 @@
 ## Exporting the app
 - Supposedly, export option is under Build menu in Android Studio but I don't have that option
 - Workaround: from main directory, find ...\build\app\outputs\apk\app.apk and copy that file onto an Android phone
+  - https://www.thecustomdroid.com/how-to-install-apk-on-android/
