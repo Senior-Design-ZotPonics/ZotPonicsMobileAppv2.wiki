@@ -51,3 +51,6 @@ Backend doesn't currently include demo features, so I took it out to avoid error
 
 ### Moved notifications and baseLevel to homePage
 The notifications used to be on systemPage, but it's messier to have that code there. Also, baseLevel is repetitive when it's the same for the whole system, so I moved that to homePage too. The look of the homePage wasn't quite the same, and I stretched the size of shelfButton to compensate. Currently though, still not 100% confident that the notifications are working. I tested it at a specific time and it worked, but I can't say whether the biweekly settings are fully working yet.
+
+### Filled out complete grow guide
+The growing guide is now complete! It could always use more advice, but at least now each page has something to say. I also fixed a small error where the settingsPage wouldn't update after loading a profile - easy addition of setState() to the push call. And I noticed an error popping up with services, since the backend team updated their code and the post function is looking for a now non-existent nutrient ratio. That was fixed by placing a dummy value in the CGWriting class, though it should be discussed with the backend team whether we need the nutrient ratio at all.
