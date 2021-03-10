@@ -54,3 +54,6 @@ The notifications used to be on systemPage, but it's messier to have that code t
 
 ### Filled out complete grow guide
 The growing guide is now complete! It could always use more advice, but at least now each page has something to say. I also fixed a small error where the settingsPage wouldn't update after loading a profile - easy addition of setState() to the push call. And I noticed an error popping up with services, since the backend team updated their code and the post function is looking for a now non-existent nutrient ratio. That was fixed by placing a dummy value in the CGWriting class, though it should be discussed with the backend team whether we need the nutrient ratio at all.
+
+### Created .apk file
+There was not a lot of clear documentation on how to do this. I added a section to the **How to run Flutter** page for the solution that worked for me. Essentially, once the .apk file is created, Android users should be able to copy the file into their phone's internal storage and install it using a file explorer. I tested it, and the phone works with the installed app when disconnected from my computer.
