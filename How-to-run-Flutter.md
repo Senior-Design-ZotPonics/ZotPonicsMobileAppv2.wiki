@@ -17,6 +17,11 @@
 - Close command to shut down the emulator
 
 ## Exporting the app
-- Supposedly, export option is under Build menu in Android Studio but I don't have that option
-- Workaround: from main directory, find ...\build\app\outputs\apk\app.apk and copy that file onto an Android phone
-  - https://www.thecustomdroid.com/how-to-install-apk-on-android/
+- From main mobile app directory, find ...\build\app\outputs\apk\app.apk and copy that file onto an Android phone
+  - Not sure how newer phones might deal with this, but I copied the .apk file directly into the Internal Storage folder and used a file explorer app to find the file and install the app
+- Many guides say to build the .apk, but don't clarify where to find that option. I found the above workaround, but it might be important to take note of those instructions
+  - File -> Profile or Debug APK -> navigate to ...\build\app\outputs\apk\app.apk and select the .apk file
+  - In the app.apk window, Build -> Generate Signed Bundle / APK
+  - Select APK for a manual installation, and Bundle for the Play Store
+  - Create a new key and keep it somewhere in the main directory
+  - If all goes well, the file will be in ...\build\app\outputs\apk\release
