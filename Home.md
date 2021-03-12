@@ -57,3 +57,6 @@ The growing guide is now complete! It could always use more advice, but at least
 
 ### Created .apk file
 There was not a lot of clear documentation on how to do this. I added a section to the **How to run Flutter in Android Studio** page for the solution that worked for me. Essentially, once the .apk file is created, Android users should be able to copy the file into their phone's internal storage and install it using a file explorer. I tested it, and the phone works with the installed app when disconnected from my computer.
+
+### Fixed profile temperatures and save setting function
+When I set the profiles, I forgot that they were supposed to be in Celsius. Now that's fixed, as well as an issue I noticed where the save button on the settingsPage wasn't triggering the pop-up message.
